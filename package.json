@@ -20,7 +20,7 @@
     "@cluetec/ngcx-tree": "^22.0.0",
     "@fortawesome/fontawesome-free": "^7.3.1",
     "rxjs": "~7.8.2",
-    "zone.js": "~0.16.3"
+    "zone.js": "~0.16.4"
   },
   "devDependencies": {
     "@angular-eslint/template-parser": "^22.8.0",
